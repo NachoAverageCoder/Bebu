@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+PyAudioWPatch==0.2.12.8
+soxr==0.5.0.post1
+numpy==2.2.6
+huggingface-hub==0.36.0
+ctranslate2==4.8.1
+av==18.0.0

@@ -1,0 +1,21 @@
+#!/bin/bash
+set -eu
+base="${XDG_DATA_HOME:-$HOME/.local/share}/bebu-preview/0.1"
+cd /usr/share/bebu
+if [[ ! -f "$base/installed" ]]; then
+    mkdir -p "$base"
+    (
+      set -e
+      python3 -m venv "$base/env"
+      "$base/env/bin/python" -m pip install --only-binary=:all: --require-hashes -r requirements.txt
+      "$base/env/bin/python" -c "import tkinter, faster_whisper, bebu"
+      touch "$base/installed"
+    ) >"$base/setup.log" 2>&1 &
+    pid=$!
+    (while kill -0 "$pid" 2>/dev/null; do echo 50; sleep 1; done; echo 100) | zenity --progress --pulsate --no-cancel --auto-close --title=Bebu --text="Installing Bebu caption dependencies. Internet required." || true
+    if ! wait "$pid"; then
+        zenity --error --text="Bebu setup failed. See $base/setup.log"
+        exit 1
+    fi
+fi
+exec "$base/env/bin/python" bebu.py

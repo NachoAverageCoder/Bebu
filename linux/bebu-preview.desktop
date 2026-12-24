@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Bebu Preview
+Comment=Translate computer playback into English with local captions
+Exec=/usr/bin/bebu-preview
+Icon=preferences-desktop-locale
+Type=Application
+Categories=AudioVideo;
+Terminal=false

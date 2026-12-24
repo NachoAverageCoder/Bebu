@@ -1,0 +1,27 @@
+#live, #live decoration {border-radius:16px; background:#111722; color:#edf4ff; font: 11pt "Cantarell";}
+#live decoration {box-shadow:0 6px 20px rgba(0,0,0,.42); border:1px solid #374356;}
+#top {background:#171f2c; border-radius:15px 15px 0 0; padding:10px 15px; border-bottom:1px solid #293343;}
+#brand {font:bold 13pt "Cantarell"; color:#f2f6ff;}
+#route {font:11pt "Cantarell"; color:#bdccdf;}
+#body {padding:18px 26px; background:transparent;}
+#previous {color:#a7b7cd; font:15pt "Cantarell";}
+#current {color:#f7faff; font:bold 22pt "Cantarell";}
+#idle {color:#98abc5; font:14pt "Cantarell";}
+#foot {padding:8px 18px; border-top:1px solid #273242;}
+#status {color:#aebfd5; font:10pt "Cantarell";}
+#live button {background:transparent; color:#bed0e6; border:0; border-radius:9px; padding:4px 9px; min-height:24px; min-width:16px; box-shadow:none; text-shadow:none; -gtk-icon-shadow:none; font:bold 10pt "Cantarell";}
+#live button:hover {background:#303e52; color:white;}
+#live button#close:hover {background:#a34055;}
+#live button#pause {background:#203d40; color:#80edd2; padding:4px 14px;}
+#live button#pause:hover {background:#295254;}
+#live button#resume {background:#7ce7cd; color:#11272a; padding:4px 14px;}
+#live button#clock {background:#202b3b;}
+#live button#clock:hover {background:#31445b;}
+#live button#route {background:#233141; color:#a0efdc; padding:4px 12px; font:bold 11pt "Cantarell";}
+#live button#route:hover {background:#30495a;}
+#reply {border-top:1px solid #293545; background:#151e2b; padding:13px 20px; color:#c0cde0;}
+#replytitle {color:#85e6cf; font:bold 13pt Cantarell;}
+#reply entry,#reply combobox button {background:#202e41; border:1px solid #35455a; border-radius:8px; color:#eff6ff; padding:6px 10px; box-shadow:none;}
+#reply entry:focus {border-color:#79d9c6;}
+#replytext {color:#c6d9ed; font:11pt Cantarell;}
+#live button#resume:disabled {background:#294346;color:#a4bebd;}

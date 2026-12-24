@@ -1,0 +1,17 @@
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.bin
+*.safetensors
+*.log
+**/reply.json
+**/speech.txt
+**/duration.txt
+**/model.txt
+linux/large-v3/
+linux/medium/
+linux/nllb/*
+!linux/nllb/languages.json
